@@ -26,3 +26,9 @@
 * Make sure everything compiled correctly:
 
         ../tests/run.sh
+
+* From the build directory, run:
+
+        export DICOMIFIER_JS_PATH=${PWD}/../src/js
+
+* The GUI is located in `src/appli/dicomifier`, the command-line applications are located in `src/appli/bruker2dicom` and `src/appli/dicom2nifti`
