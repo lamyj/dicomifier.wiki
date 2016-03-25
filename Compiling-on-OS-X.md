@@ -21,7 +21,7 @@
           -D Odil_INCLUDE_DIR=${ODIL_ROOT}/src \
           -D Odil_LIBRARY=${ODIL_ROOT}/build/src/libodil.dylib \
           -D CMAKE_INSTALL_PREFIX=install \
-          -D "EXTRA_BUNDLE_DIRS=${PWD}/install/lib;/usr/local/opt/icu4c/lib"
+          -D "EXTRA_BUNDLE_DIRS=${PWD}/install/lib;/usr/local/opt/icu4c/lib" \
           ..
         ninja
 
@@ -29,8 +29,6 @@
 
         ../tests/run.sh
 
-* From the build directory, run:
+* Build the bundle:
 
-        export DICOMIFIER_JS_PATH=${PWD}/../src/js
-
-* The GUI is located in `src/appli/dicomifier`, the command-line applications are located in `src/appli/bruker2dicom` and `src/appli/dicom2nifti`
+        ninja install
