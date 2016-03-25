@@ -17,7 +17,7 @@
           -D CMAKE_SHARED_LINKER_FLAGS="-L /usr/local/lib" \
           -D CMAKE_EXE_LINKER_FLAGS="-L /usr/local/lib" \
           -D V8_INCLUDE_DIR=/usr/local/Cellar/v8-315/3.15.11/include/ \
-          -D V8_LIBRARY=/usr/local/Cellar/v8-315/3.15.11/lib/libv8.dylib 
+          -D V8_LIBRARY=/usr/local/Cellar/v8-315/3.15.11/lib/libv8.dylib \
           -D Odil_INCLUDE_DIR=${ODIL_ROOT}/src \
           -D Odil_LIBRARY=${ODIL_ROOT}/build/src/libodil.dylib \
           ..
