@@ -20,6 +20,8 @@
           -D V8_LIBRARY=/usr/local/Cellar/v8-315/3.15.11/lib/libv8.dylib \
           -D Odil_INCLUDE_DIR=${ODIL_ROOT}/src \
           -D Odil_LIBRARY=${ODIL_ROOT}/build/src/libodil.dylib \
+          -D CMAKE_INSTALL_PREFIX=install \
+          -D "EXTRA_BUNDLE_DIRS=${PWD}/install/lib;/usr/local/opt/icu4c/lib"
           ..
         ninja
 
