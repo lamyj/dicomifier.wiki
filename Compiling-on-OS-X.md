@@ -33,3 +33,10 @@
 * Build the bundle:
 
         ninja install
+
+* Build the DMG:
+
+        mkdir dmg
+        cp -r install/dicomifier.app dmg
+        ln -s /Applications dmg
+        hdiutil create -fs HFS+ -srcfolder dmg -volname "Dicomifier 0.5.5" "Dicomifier 0.5.5.dmg"
