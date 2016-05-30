@@ -29,3 +29,5 @@ To keep this variety and at the same type avoid repeating the values for each pi
 For a simple example, consider an ImageType item of value `["ORIGINAL", "PRIMARY"]`: it is and 1-D array and applies to the whole n-D NIfTI data (since m equals 0). This means that each subset of the NIfTI data has an ImageType of value `["ORIGINAL", "PRIMARY"]`.
 
 An intermediate example is an EchoTime item of value `[[10], [20]]`. It is a 2-D array, and for a 4-D NIfTI file, each value (respectively `[10]` and `[20]`) apply to a 3-D volume (since m equals 1). The first 3D volume in the 4D NIfTI file will have an echo time value of `[10]` (remember that each value is an array, even single-valued items) and that the second 3D volume in the 4D NIfTI file will have an echo time value of `[20]`.
+
+A reference implementation computing the value of a meta-data item at a [single voxel](https://github.com/lamyj/dicomifier/blob/master/src/python/dicomifier/meta_data.py#L64-L76) or on the [whole volume](https://github.com/lamyj/dicomifier/blob/master/src/python/dicomifier/meta_data.py#L44-L62) is given in the source code of dicomifier.
