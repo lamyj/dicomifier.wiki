@@ -23,7 +23,7 @@
 
 * Make sure everything compiled correctly:
 
-        ../tests/run.sh
+        ../tests/run_tests.sh
 
 * Build the bundle:
 
