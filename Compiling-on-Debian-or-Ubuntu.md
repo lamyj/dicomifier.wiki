@@ -14,4 +14,4 @@
 
 * Make sure everything compiled correctly:
 
-        ../tests/run_tesst.sh
+        ../tests/run_tests.sh
