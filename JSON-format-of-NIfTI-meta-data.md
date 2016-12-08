@@ -2,7 +2,13 @@
 
 ## Introduction
 
-TODO: summarize JSON types (number, string, boolean, array, object, null)
+JSON is a typed data format, with the following types:
+* number (integer and real)
+* string (encoded in UTF-8)
+* boolean
+* array
+* object (equivalent to a dictionary in Python, a map in C++ or a hash in Perl)
+* null (an empty value)
 
 ## Keys
 
