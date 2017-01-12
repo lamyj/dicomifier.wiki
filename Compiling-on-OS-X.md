@@ -4,7 +4,8 @@
 
 * Install a few Homebrew packages: 
 
-        brew install python boost-python qt
+        brew install niftilib python boost-python qt
+* Install `numpy`
 * Fetch the [latest stable version](https://github.com/lamyj/dicomifier/releases), unzip it
 * From the source directory:
 
@@ -12,7 +13,7 @@
         cd build
         export PKG_CONFIG_PATH=/usr/local/lib
         cmake -G Ninja \
-          -D CMAKE_CXX_FLAGS="-std=c++11" \
+          -D CMAKE_CXX_FLAGS="-I/usr/local/lib/python2.7/site-packages/numpy/core/include" \
           -D CMAKE_INSTALL_PREFIX=install \
           -D PYTHON_LIBRARY=/usr/local/Frameworks/Python.framework/Versions/2.7/lib/libpython2.7.dylib \
           -D Odil_INCLUDE_DIR=${ODIL_ROOT}/src \
